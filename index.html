@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Islamic Agahi 786 - Authentic Islamic Resources, Quran Recitations, and Scholarly Discourses">
+    <title>Islamic Agahi 786</title>
+    <!-- Google Fonts for Modern Typography & Nastaleeq -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+
+    <!-- Video/Image Background -->
+    <div class="bg-wrapper">
+        <img src="assets/islamic_theme_bg.png" alt="Islamic Background" class="bg-image">
+    </div>
+
+    <!-- Glassmorphism Container -->
+    <div class="glass-container">
+
+        <!-- Header / Nav -->
+        <header>
+            <div class="logo-container">
+                <img src="assets/islamic_agahi_logo.png" alt="Islamic Agahi 786 Logo" class="logo">
+                <h1>Islamic Agahi 786</h1>
+            </div>
+
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="ur">اردو</button>
+                <button class="lang-btn" data-lang="ar">العربية</button>
+            </div>
+        </header>
+
+        <!-- Main Navigation Tabs -->
+        <nav class="main-tabs">
+            <button class="tab-btn active" data-target="siparas">
+                <i class="fa-solid fa-book-quran"></i> <span data-i18n="siparas">30 Siparas</span>
+            </button>
+            <button class="tab-btn" data-target="kalmas">
+                <i class="fa-solid fa-star-and-crescent"></i> <span data-i18n="kalmas">6 Kalmas</span>
+            </button>
+            <button class="tab-btn" data-target="scholars">
+                <i class="fa-solid fa-microphone-lines"></i> <span data-i18n="scholars">Scholars</span>
+            </button>
+            <button class="tab-btn" data-target="gallery">
+                <i class="fa-solid fa-images"></i> <span data-i18n="gallery">Gallery</span>
+            </button>
+        </nav>
+
+        <!-- Content Area -->
+        <main class="content-area">
+
+            <!-- Siparas Tab -->
+            <section id="siparas" class="tab-content active">
+                <h2 data-i18n="siparasTitle">30 Siparas (Audio & Urdu Translation)</h2>
+                <div class="grid-container" id="sipara-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- Kalmas Tab -->
+            <section id="kalmas" class="tab-content">
+                <h2 data-i18n="kalmasTitle">6 Kalmas of Islam</h2>
+                <div class="grid-container" id="kalma-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- Scholars Tab -->
+            <section id="scholars" class="tab-content">
+                <h2 data-i18n="scholarsTitle">Scholarly Discourses</h2>
+                <div class="grid-container scholars-grid">
+                    <div class="scholar-card glass-panel">
+                        <h3>Dr. Zakir Naik</h3>
+                        <p>Q&A Session</p>
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/5D22z2d48vE"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen style="border-radius: 12px; margin-top: 10px;"></iframe>
+                    </div>
+                    <div class="scholar-card glass-panel">
+                        <h3>Dr. Israr Ahmed</h3>
+                        <p>Bayanul Quran</p>
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/Y-9MvUjV_9k"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen style="border-radius: 12px; margin-top: 10px;"></iframe>
+                    </div>
+                    <div class="scholar-card glass-panel">
+                        <h3>Maulana Tariq Jameel</h3>
+                        <p>Heart Touching Bayan</p>
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/g2f_M8m5i5U"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen style="border-radius: 12px; margin-top: 10px;"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Tab -->
+            <section id="gallery" class="tab-content">
+                <h2 data-i18n="galleryTitle">Multimedia Gallery</h2>
+                <div class="grid-container gallery-grid">
+                    <div class="gallery-item glass-panel" style="padding: 0; overflow: hidden; height: auto;">
+                        <img src="assets/gallery/makkah.png" alt="Makkah"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px 16px 0 0;">
+                        <p style="padding: 10px; margin: 0; font-weight: bold;">Makkah</p>
+                    </div>
+                    <div class="gallery-item glass-panel" style="padding: 0; overflow: hidden; height: auto;">
+                        <img src="assets/gallery/madinah.png" alt="Madinah"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px 16px 0 0;">
+                        <p style="padding: 10px; margin: 0; font-weight: bold;">Madinah</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 Islamic Agahi 786. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js?v=6"></script>
+</body>
+
+</html>
